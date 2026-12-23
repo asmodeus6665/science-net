@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Соавторы — профессиональная сеть учёных</title>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Literata:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">Соавторы</a>
+  <nav><a href="#it">Разделы</a><a href="#events">События</a><a href="#faq">Вопросы</a></nav>
+  <div id="guest"><button class="link" data-open="login">Войти</button><button data-open="register">Регистрация</button></div>
+  <div id="user" hidden><button class="link" id="profileBtn"></button><button id="logout">Выйти</button></div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Найдите соавтора для следующего исследования</h1>
+    <p>Профессиональная сеть для учёных, аспирантов и студентов: профили, поиск коллег по направлениям, конференции и гранты.</p>
+    <button data-open="register">Создать профиль</button>
+  </section>
+  <section id="people">
+    <div id="tabs"></div>
+    <h2 id="sciTitle"></h2>
+    <p id="sciText"></p>
+    <p><b>Темы:</b> <span id="sciTopics"></span></p>
+    <h3>Учёные раздела</h3>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Имя, тема или город" aria-label="Поиск">
+          </div>
+    <ul id="list"></ul>
+    <p class="note">Профили приведены для примера.</p>
+  </section>
+  <section id="events">
+    <h2>События и гранты</h2>
+    <dl>
+      <dt>15 февраля 2027</dt><dd>Приём тезисов на конференцию молодых учёных</dd>
+      <dt>1 марта 2027</dt><dd>Конкурс малых грантов на междисциплинарные проекты</dd>
+      <dt>20 апреля 2027</dt><dd>Онлайн-семинар «Как написать статью в журнал»</dd>
+    </dl>
+    <p class="note">Даты и события демонстрационные, замените их на свои.</p>
+  </section>
+  <section id="faq">
+    <h2>Вопросы</h2>
+    <details><summary>Кто может зарегистрироваться?</summary><p>Исследователи, преподаватели, аспиранты и студенты.</p></details>
+    <details><summary>Это платно?</summary><p>Нет, профиль и поиск бесплатны.</p></details>
+    <details><summary>Где хранятся данные?</summary><p>Это учебная версия: данные остаются только в вашем браузере. Не вводите настоящий пароль.</p></details>
+  </section>
+</main>
+<footer>© 2026 Соавторы. Учебный проект.</footer>
+
+<dialog id="auth">
+  <form id="form">
+    <h2 id="formTitle"></h2>
+    <label class="reg">ФИО<input name="name" autocomplete="name"></label>
+    <label class="reg">Наука<select name="area"></select></label>
+    <label>Логин<input name="login" required minlength="3" autocomplete="username"></label>
+    <label>Пароль (от 8 символов)<input name="password" type="password" minlength="8" required></label>
+    <p id="error" role="alert"></p>
+    <button id="submit"></button>
+    <button type="button" class="link" id="switch"></button>
+    <button type="button" class="link" id="close">Закрыть</button>
+  </form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>

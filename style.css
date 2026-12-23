@@ -1,0 +1,35 @@
+:root{--ink:#13294b;--bg:#f3f6fa;--card:#fff;--mark:#ffd54a;--muted:#54657f;--line:#cfd9e8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 "Golos Text",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header,main,footer{max-width:900px;margin:auto;padding:16px 20px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+nav{display:flex;gap:16px}
+a{color:inherit;text-decoration:none}
+h1,h2,.logo{font-family:Literata,Georgia,serif;line-height:1.2}
+.logo{font-size:1.4rem;font-weight:700}
+h1{font-size:clamp(2rem,6vw,3.2rem);max-width:16em;margin:0 0 16px}
+section{padding:40px 0;border-bottom:1px solid var(--line)}
+.hero p{max-width:34em;color:var(--muted)}
+button{font:inherit;font-weight:600;border:0;border-radius:6px;padding:9px 18px;background:var(--mark);color:var(--ink);cursor:pointer}
+button.link{background:none;padding:9px 8px;text-decoration:underline}
+input,select{font:inherit;width:100%;padding:9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid #2f6fd6;outline-offset:2px}
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.filters>*{flex:1 1 220px}
+#list{list-style:none;padding:0}
+#list li{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:var(--card);padding:14px 16px;border-bottom:1px solid var(--line)}
+#list small{display:block;color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+dt{font-weight:600}
+dd{margin:0 0 14px}
+details{padding:8px 0}
+summary{cursor:pointer;font-weight:600}
+dialog{border:0;border-radius:10px;width:min(400px,92vw);padding:24px;color:var(--ink)}
+dialog::backdrop{background:rgba(19,41,75,.65)}
+dialog label{display:block;margin-bottom:10px}
+#error{color:#b3261e;min-height:1.6em;margin:4px 0}
+[hidden]{display:none!important}
+#tabs{display:flex;flex-wrap:wrap;gap:8px}
+#tabs a{padding:6px 16px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+#tabs a.active{background:var(--ink);color:#fff}
