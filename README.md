@@ -5,9 +5,6 @@
 ## Запуск
 Откройте `index.html` в браузере.
 
-## GitHub Pages
-1. Создайте репозиторий и загрузите все файлы в корень.
-2. Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
 
 ## Важно
 Сервера нет: аккаунты хранятся только в браузере (localStorage).
